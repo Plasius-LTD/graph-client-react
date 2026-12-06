@@ -51,8 +51,8 @@
   },
   "homepage": "https://github.com/Plasius-LTD/graph-client-react#readme",
   "dependencies": {
-    "@plasius/graph-client-core": "^0.1.19",
-    "@plasius/graph-contracts": "^0.1.17"
+    "@plasius/graph-client-core": "^0.1.20",
+    "@plasius/graph-contracts": "^0.1.18"
   },
   "peerDependencies": {
     "react": "^19"
